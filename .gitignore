@@ -1,0 +1,22 @@
+# Compilados Java
+*.class
+
+# Pacotes
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+Thumbs.db
+.DS_Store
